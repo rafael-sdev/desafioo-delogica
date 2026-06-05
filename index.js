@@ -1,1 +1,4 @@
-console.log("ola mundo")
+let xpdoHeroi = require('./xpdo-heroi')
+module.exports = {
+    xpdoHeroi
+}
